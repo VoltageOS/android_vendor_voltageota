@@ -4,12 +4,12 @@
         "maintainer": "Frost",
         "oem": "Xiaomi",
         "device": "Redmi Note 11 Pro 5G / 11 Pro+ 5G / 11E Pro / POCO X4 Pro 5G",
-        "filename": "voltage-6.3-veux-20261112-0804-OFFICIAL.zip",
-        "download": "https://sourceforge.net/projects/voltage-os/files/veux/voltage-6.3-veux-20261112-0804-OFFICIAL.zip/download",
-        "timestamp": 1794469886,
-        "md5": "dc1f7a33f8b7ca5a26170f12179b138d",
-        "size": 1522856025,
-        "version": "6.3"
+        "filename": "voltage-6.4-veux-20261213-0603-OFFICIAL.zip",
+        "download": "https://sourceforge.net/projects/voltage-os/files/veux/voltage-6.4-veux-20261213-0603-OFFICIAL.zip/download",
+        "timestamp": 1797138942,
+        "md5": "4f3416dfd9ba9dbfa33027337760d904",
+        "size": 1525319655,
+        "version": "6.4"
     }
   ]
 }

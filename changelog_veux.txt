@@ -1,5 +1,14 @@
 -----------------------------------------------------------
 
+VoltageOS 6.4
+
+Build Date: 13/12/2026
+
+Kernel Side:
+- Merged latest LineageOS kernel changes
+
+-----------------------------------------------------------
+
 VoltageOS 6.3
 
 Build Date: 12/11/2026
