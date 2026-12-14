@@ -1,5 +1,17 @@
 -----------------------------------------------------------
 
+VoltageOS 6.4
+
+Build Date: 14/12/2026
+
+Device Side:
+- Fixed some mic related issues
+
+Kernel Side:
+- Merged latest LOS kernel changes
+
+-----------------------------------------------------------
+
 VoltageOS 6.3
 
 Build Date: 12/11/2026

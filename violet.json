@@ -4,12 +4,12 @@
         "maintainer": "Frost",
         "oem": "Xiaomi",
         "device": "Redmi Note 7 Pro",
-        "filename": "voltage-6.3-violet-20261112-0902-OFFICIAL.zip",
-        "download": "https://sourceforge.net/projects/voltage-os/files/violet/voltage-6.3-violet-20261112-0902-OFFICIAL.zip/download",
-        "timestamp": 1794473303,
-        "md5": "d74dc728280550eb896594857f50eef8",
-        "size": 1746567335,
-        "version": "6.3"
+        "filename": "voltage-6.4-violet-20261214-0732-OFFICIAL.zip",
+        "download": "https://sourceforge.net/projects/voltage-os/files/violet/voltage-6.4-violet-20261214-0732-OFFICIAL.zip/download",
+        "timestamp": 1797230170,
+        "md5": "d45103f7d940d139b1b6db41959f9fa5",
+        "size": 1750280343,
+        "version": "6.4"
     }
   ]
 }

@@ -4,6 +4,9 @@ VoltageOS 6.4
 
 Build Date: 13/12/2026
 
+Device Side:
+- Fixed some mic related issues
+
 Kernel Side:
 - Merged latest LineageOS kernel changes
 
